@@ -16,7 +16,7 @@
   "main": "./index.js",
   "scripts": {
     "dev": "pnpx @eslint/config-inspector --config index.js",
-    "release": "changelogen --release && pnpm publish && git push --follow-tags"
+    "release": "changelogen --release --no-github && pnpm publish && git push --follow-tags && changelogen gh release"
   },
   "packageManager": "pnpm@10.17.1",
   "dependencies": {
