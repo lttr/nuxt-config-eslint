@@ -1,6 +1,22 @@
 # Changelog
 
 
+## v0.5.0
+
+[compare changes](https://github.com/lttr/nuxt-config-eslint/compare/v0.4.2...v0.5.0)
+
+### 🚀 Enhancements
+
+- ⚠️  Require ESLint 10 ([59dac83](https://github.com/lttr/nuxt-config-eslint/commit/59dac83))
+
+#### ⚠️ Breaking Changes
+
+- ⚠️  Require ESLint 10 ([59dac83](https://github.com/lttr/nuxt-config-eslint/commit/59dac83))
+
+### ❤️ Contributors
+
+- Lukas Trumm <lukas.trumm@gmail.com>
+
 ## v0.4.2
 
 [compare changes](https://github.com/lttr/nuxt-config-eslint/compare/v0.4.1...v0.4.2)
