@@ -20,11 +20,11 @@
   },
   "packageManager": "pnpm@10.17.1",
   "dependencies": {
-    "eslint": "^9.39.0",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-flat-config-utils": "^2.1.4",
-    "eslint-plugin-vue-scoped-css": "^2.12.0",
-    "eslint-plugin-vuejs-accessibility": "^2.4.1"
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-flat-config-utils": "^3.2.0",
+    "eslint-plugin-vue-scoped-css": "^3.1.4",
+    "eslint-plugin-vuejs-accessibility": "^2.6.3"
   },
   "devDependencies": {
     "changelogen": "^0.6.2"
